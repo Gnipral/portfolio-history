@@ -1,41 +1,41 @@
 {
-  "generated": "2026-11-30T18:29:42Z",
+  "generated": "2026-12-07T18:35:20Z",
   "status": "warning",
   "warnings": [
     "last daily snapshot: MSCI World weights: Error: iShares holdings: no \"Fund Holdings as of\" date"
   ],
   "files": {
     "fx-rates.json": {
-      "rows": 4330,
+      "rows": 4335,
       "firstDate": "2010-01-04",
-      "lastDate": "2026-11-27",
+      "lastDate": "2026-12-04",
       "staleDays": 3,
       "gaps": [],
       "jumps": [],
       "missingValues": 0
     },
     "benchmark-iwda.json": {
-      "rows": 4327,
+      "rows": 4332,
       "firstDate": "2010-01-04",
-      "lastDate": "2026-11-27",
+      "lastDate": "2026-12-04",
       "staleDays": 3,
       "gaps": [],
       "jumps": [],
       "missingValues": 0
     },
     "benchmark-vwce.json": {
-      "rows": 1866,
+      "rows": 1871,
       "firstDate": "2019-07-29",
-      "lastDate": "2026-11-27",
+      "lastDate": "2026-12-04",
       "staleDays": 3,
       "gaps": [],
       "jumps": [],
       "missingValues": 0
     },
     "benchmark-sxr8.json": {
-      "rows": 4200,
+      "rows": 4205,
       "firstDate": "2010-05-19",
-      "lastDate": "2026-11-27",
+      "lastDate": "2026-12-04",
       "staleDays": 3,
       "gaps": [],
       "jumps": [
