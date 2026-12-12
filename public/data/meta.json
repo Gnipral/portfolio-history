@@ -1,5 +1,5 @@
 {
-  "lastCheck": "2026-12-11T11:01:41Z",
+  "lastCheck": "2026-12-12T11:20:32Z",
   "sources": {
     "fx-rates.json": "European Central Bank reference rates via Frankfurter (api.frankfurter.dev)",
     "benchmark-iwda.json": "Yahoo Finance daily closes (IWDA.AS)",
@@ -9,24 +9,24 @@
   },
   "files": {
     "fx-rates.json": {
-      "rows": 4339,
+      "rows": 4340,
       "firstDate": "2010-01-04",
-      "lastDate": "2026-12-10"
+      "lastDate": "2026-12-11"
     },
     "benchmark-iwda.json": {
-      "rows": 4336,
+      "rows": 4337,
       "firstDate": "2010-01-04",
-      "lastDate": "2026-12-10"
+      "lastDate": "2026-12-11"
     },
     "benchmark-vwce.json": {
-      "rows": 1875,
+      "rows": 1876,
       "firstDate": "2019-07-29",
-      "lastDate": "2026-12-10"
+      "lastDate": "2026-12-11"
     },
     "benchmark-sxr8.json": {
-      "rows": 4209,
+      "rows": 4210,
       "firstDate": "2010-05-19",
-      "lastDate": "2026-12-10"
+      "lastDate": "2026-12-11"
     },
     "msci-world-weights.json": {
       "rows": 1249,
