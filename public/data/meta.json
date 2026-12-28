@@ -1,5 +1,5 @@
 {
-  "lastCheck": "2026-12-27T00:58:46Z",
+  "lastCheck": "2026-12-28T01:28:43Z",
   "sources": {
     "fx-rates.json": "European Central Bank reference rates via Frankfurter (api.frankfurter.dev)",
     "benchmark-iwda.json": "Yahoo Finance daily closes (IWDA.AS)",
